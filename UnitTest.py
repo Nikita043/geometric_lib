@@ -27,6 +27,7 @@ class SquareTestCase(unittest.TestCase):
         self.assertAlmostEqual(result,6.25,msg ="Нет, площадь квадрата должна быть равна 6.25")
 
 # =====================================================================================================
+
 class RectangleTestCase(unittest.TestCase):
     def test_area_zero(self):
         result = rectangle_area(0,5)
@@ -51,7 +52,9 @@ class RectangleTestCase(unittest.TestCase):
     def test_area_float(self):
         result = rectangle_area(2.5,9.2)
         self.assertAlmostEqual(result,23,msg = "Нет, площадь прямоугольника должна быть равна 23")
+
 # =====================================================================================================
+
 class TriangleTestCase(unittest.TestCase):
     def test_area_zero(self):
         result = triangle_area(10,0)
@@ -79,7 +82,8 @@ class TriangleTestCase(unittest.TestCase):
         result = triangle_area(7.5,9.2)
         self.assertAlmostEqual(result,34.5,msg = "Нет, площадь треугольника должна быть равна 34.5")
         
-# =======================================================================================
+# =====================================================================================================
+
 class CircleTestCase(unittest.TestCase):
     def test_area_zero(self):
         result = circle_area(0)
